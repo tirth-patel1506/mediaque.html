@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    nav {
+        width: 100%;
+        height: 100px;
+        background-color: black;
+        color: aliceblue;
+        align-items: center;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 30px;
+        width: 25%;
+        height: inherit;
+        padding: 15px 125px;
+        font-weight: bold;
+    }
+
+    .logo span {
+        font-size: 45px;
+        color: #3b82f6;
+    }
+
+    .link1 {
+        display: flex;
+        flex-wrap: wrap;
+        width: 25%;
+        height: inherit;
+        list-style: none;
+        justify-content: center;
+        align-items: center;
+        /* justify-content: space-evenly; */
+    }
+
+    .link1 li a {
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+        text-transform: uppercase;
+    }
+
+    .link2 {
+        display: flex;
+        flex-wrap: wrap;
+        width: 25%;
+        height: inherit;
+        list-style: none;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+
+    .link2 li a {
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+        text-transform: uppercase;
+    }
+
+    .link3 {
+        display: flex;
+        flex-wrap: wrap;
+        width: 25%;
+        height: inherit;
+        list-style: none;
+        /* justify-content: space-evenly; */
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(10, 159, 209);
+    }
+
+    .link3 li a {
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+        text-transform: uppercase;
+    }
+
+    .sec1 {
+        height: 60px;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        color: gray;
+    }
+
+    .link4 {
+        display: flex;
+        flex-wrap: wrap;
+        width: 75%;
+        height: inherit;
+        list-style: none;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+
+    .link4 li a {
+        text-decoration: none;
+        color: gray;
+        font-size: 18px;
+        text-transform: uppercase;
+    }
+
+    .sec2 i {
+        color: gray;
+        margin-top: 15px;
+        font-size: 25px;
+    }
+
+    .main {
+        height: 550px;
+        width: 100%;
+        background-color: rgb(1, 16, 60);
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .child1 {
+        height: inherit;
+        width: 60%;
+    }
+
+    .child1 img {
+        height: 350px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .child2 {
+        height: inherit;
+        width: 40%;
+        color: aliceblue;
+        font-size: 50px;
+    }
+
+    .child2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        gap: 20px;
+    }
+
+    .child2 p {
+        font-size: 20px;
+    }
+
+    button {
+        height: 40px;
+        width: 30%;
+        border-radius: 25px;
+        background-color: rgb(1, 16, 60);
+        color: aliceblue;
+        border: 2px solid #4F46E5;
+    }
+
+    .photo {
+        height: 150px;
+        width: 100%;
+        display: flex;
+        background-color: white;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .photo h1 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .photo p {
+        font-size: 20px;
+        width: 60%;
+        margin: auto;
+        text-align: justify;
+        line-height: 1.6;
+    }
+
+    body {
+        font-family: Arial;
+    }
+
+    .container {
+        height: 600px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        padding: 40px;
+    }
+
+    .card {
+        padding: 20px;
+        border-radius: 20px;
+        text-align: center;
+        color: #000;
+        background: linear-gradient(to bottom, #9eaec3, #3b82f6);
+        transition: 0.3s;
+    }
+
+    .card:nth-child(2) {
+        background: linear-gradient(to bottom, #adc5b9, #10b981);
+    }
+
+    .card:nth-child(3) {
+        background: linear-gradient(to bottom, #cec0b7, #f97316);
+    }
+
+    .card:hover {
+        transform: translateY(-15px);
+    }
+
+    .card img {
+        width: 70%;
+        height: 250px;
+    }
+
+    .card h2 {
+        margin: 5px 0;
+    }
+
+    .card p {
+        color: #333;
+    }
+
+    .card h3 {
+        margin: 10px 0;
+    }
+
+    .card button {
+        width: 110px;
+        border: none;
+        border-radius: #111827;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .card button:hover {
+        background: #3866c8;
+        transform: translateY(-3px);
+    }
+
+    .footer {
+        height: 50px;
+        width: 100%;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: aliceblue;
+    }
+
+    footer .f2 {
+        font-size: 30px;
+    }
+
+    footer .f1 {
+        font-size: 20px;
+    }
+
+    @media(min-width: 1024px) {
+        .logo {
+            padding: 15px 40px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .link1,
+        .link2,
+        .link3 {
+            width: 100%;
+            justify-content: center;
+            gap: 20px;
+            height: auto;
+            padding: 10px 0;
+        }
+
+        .main {
+            height: auto;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .child1,
+        .child2 {
+            width: 100%;
+            text-align: center;
+        }
+
+        .child1 img {
+            height: auto;
+            max-width: 80%;
+        }
+
+        .child2 {
+            font-size: 30px;
+        }
+
+        button {
+            width: 200px;
+        }
+
+        .container {
+            flex-wrap: wrap;
+            height: auto;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            width: 40%;
+        }
+
+        .photo p {
+            width: 80%;
+        }
+    }
+
+    @media(max-width: 768px) {
+
+        nav {
+            height: auto;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px 0;
+        }
+
+        .logo {
+            padding: 10px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .link1,
+        .link2,
+        .link3 {
+            width: 100%;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 0;
+
+        }
+
+        .link3 {
+            background-color: rgb(10, 159, 209);
+        }
+
+        .sec1 {
+            flex-direction: column;
+            height: auto;
+            gap: 10px;
+        }
+
+        .link4 {
+            width: 100%;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .main {
+            flex-direction: column;
+            height: auto;
+            padding: 20px;
+        }
+
+        .child1,
+        .child2 {
+            width: 100%;
+        }
+
+        .child1 img {
+            width: 100%;
+            height: auto;
+        }
+
+        .child2 {
+            font-size: 24px;
+            padding: 10px;
+        }
+
+        .child2 p {
+            font-size: 16px;
+        }
+
+        button {
+            width: 70%;
+        }
+
+        .container {
+            flex-direction: column;
+            align-items: center;
+            height: auto;
+            padding: 20px;
+        }
+
+        .card {
+            width: 90%;
+        }
+
+        .photo {
+            height: auto;
+            padding: 20px;
+        }
+
+        .photo p {
+            width: 100%;
+            font-size: 16px;
+        }
+
+        footer {
+            flex-direction: column;
+            height: auto;
+            gap: 10px;
+            text-align: center;
+            padding: 10px;
+        }
+    }
+</style>
+
+<body>
+    <nav>
+        <div class="logo">Mo<span>j</span>o</div>
+
+        <ul class="link1">
+            <li><a href="#">article</a></li>
+            <li><a href="#">shoes</a></li>
+            <li><a href="#">magazine</a></li>
+            <li><a href="#">help</a></li>
+        </ul>
+        <ul class="link2">
+            <li><a href="#">john doe</a></li>
+            <li><a href="#">cart(1)</a></li>
+        </ul>
+        <ul class="link3">
+            <li><a href="#">men</a></li>
+            <li><a href="#">women</a></li>
+        </ul>
+    </nav>
+    <div class="sec1">
+        <ul class="link4">
+            <li><a href="#">popular</a></li>
+            <li><a href="#">most viewed</a></li>
+            <li><a href="#">newest</a></li>
+            <li><a href="#">random</a></li>
+        </ul>
+        <div class="sec2"><i class="fa-solid fa-magnifying-glass" style="color: gray;"></i></div>
+        <div class="main">
+            <div class="child1">
+                <img src="nike shoes.png" alt="">
+            </div>
+            <div class="child2">
+                <div class="h1">Hiroshi Fijiware's <br>X Nike</div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <button>Watch the video</button>
+            </div>
+        </div>
+        <div class="photo">
+            <h1>OTHER GREAT SHOES</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit deleniti aliquam quaerat velit, unde
+                itaque. Quisquam?</p>
+        </div>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="S shoes.png" height="50px">
+                <h2>Nike Roeshe Gold</h2>
+                <p>134 left in stock</p>
+                <h3>$134</h3>
+                <button>Add to cart</button>
+            </div>
+
+            <div class="card">
+                <img src="S shoes.png" height="170px">
+                <h2>Nike Roeshe Gold</h2>
+                <p>134 left in stock</p>
+                <h3>$134</h3>
+                <button>Add to cart</button>
+            </div>
+
+            <div class="card">
+                <img src="S shoes.png" height="170px">
+                <h2>Nike Roeshe Gold</h2>
+                <p>134 left in stock</p>
+                <h3>$134</h3>
+                <button>Add to cart</button>
+            </div>
+
+        </div>
+
+        <footer>
+            <div class="f1">Lorem ipsum dolor sit amet consectetur.</div>
+            <div class="f2">
+                <i class="fa-brands fa-square-facebook" style="color:black;"></i>
+
+                <i class="fa-brands fa-pinterest" style="color:black;"></i>
+
+                <i class="fa-brands fa-square-twitter" style="color: black;"></i>
+
+                <i class="fa-brands fa-square-instagram" style="color: black;"></i>
+            </div>
+            <div class="f1">Lorem ipsum dolor sit amet consectetur.</div>
+        </footer>
+    </div>
+</body>
+
+</html>
